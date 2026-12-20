@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Anthropic slate */
+  --color-slate-dark: #383f4e;
+  --color-slate-medium: #4b5468;
+  --color-slate-light: #717b94;
+}

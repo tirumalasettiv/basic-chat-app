@@ -1,0 +1,5 @@
+fastapi[standard]
+# Stay below 2.0: SDK 2.x sends API version 2026-10-21, which rejects `temperature`.
+anthropic>=1,<2
+python-dotenv
+pytest
